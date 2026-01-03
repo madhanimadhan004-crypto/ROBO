@@ -8,6 +8,8 @@ public class GitHubPrectesTest{
 	public void GitHubPractes()
 	{
 		System.out.println("hello");
+		System.getProperty("Mu");
+		System.out.println("hii");
 	}
 
 }
